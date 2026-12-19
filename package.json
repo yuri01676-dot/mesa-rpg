@@ -1,0 +1,10 @@
+{
+  "name": "mesa-rpg",
+  "version": "1.0.0",
+  "description": "Mesa virtual de RPG para jogar online com amigos (servidor sem dependências)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "private": true
+}

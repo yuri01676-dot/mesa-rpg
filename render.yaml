@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: mesa-rpg
+    runtime: node
+    plan: free
+    buildCommand: echo "sem dependencias"
+    startCommand: node server.js
+    envVars:
+      - key: MASTER_PIN
+        sync: false
